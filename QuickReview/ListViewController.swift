@@ -8,7 +8,7 @@
 import UIKit
 
 class ListViewController: UIViewController, UITableViewDataSource, UITableViewDelegate {
-
+    let arr = [1, 2, 3]
     let tableView = UITableView()
     let data = ["Apple", "Banana", "Mango", "Orange", "Grapes"]
 

@@ -16,8 +16,7 @@ class ViewController: UIViewController {
         title = "Home"
 
         // ❌ Crash example (keep for AI testing)
-        let arr = [1, 2, 3]
-      //  print(arr[10])  // crash
+      
 
         // ❌ Duplicate logic
         var a = 220
